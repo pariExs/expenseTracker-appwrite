@@ -1,0 +1,13 @@
+const conf = {
+    appwriteUrl: String(import.meta.env.VITE_APPWRITE_URL),
+    appwriteProjectId: String(import.meta.env.VITE_APPWRITE_PROJECT_ID),
+    appwriteDatabaseId: String(import.meta.env.VITE_APPWRITE_DATABASE_ID),
+    appwriteCollectionId: String(import.meta.env.VITE_APPWRITE_COLLECTION_ID),
+    appwriteBucketId: String(import.meta.env.VITE_APPWRITE_BUCKET_ID),
+    appwriteProfileCollectionId:String(import.meta.env.VITE_APPWRITE_PROFILE_COLLECTION_ID),
+    appwriteCategoryCollectionId:String(import.meta.env.VITE_APPWRITE_CATEGORY_COLLECTION_ID),
+    appwriteBudgetCollectionId:String(import.meta.env.VITE_APPWRITE_BUDGET_COLLECTION_ID)
+}
+// there was a name issue with the import.meta.env.VITE_APPWRITE_URL, it was later fixed in debugging video
+
+export default conf
